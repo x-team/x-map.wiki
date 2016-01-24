@@ -12,10 +12,10 @@ a X-Labs project from X-Team.
 
 Table of Contents:
 
-- [Server](Server.md)
-- [Client](Client.md)
-  - [Contributing](Client-Contributing.md) - Contributing flow and code standards.
-  - [Development](Client-Development.md) - Getting started instructions.
-  - [Features](Client-Features.md) - Brief descriptions of resources used in the stack.
-  - [Commands](Client-Commands.md) - The files in the root folder and what they're used for.
-  - [Files](Client-Files.md) - The commands you can run in the command line.
+- [Server](Server)
+- [Client](Client)
+  - [Contributing](Client-Contributing) - Contributing flow and code standards.
+  - [Development](Client-Development) - Getting started instructions.
+  - [Features](Client-Features) - Brief descriptions of resources used in the stack.
+  - [Commands](Client-Commands) - The files in the root folder and what they're used for.
+  - [Files](Client-Files) - The commands you can run in the command line.

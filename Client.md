@@ -6,11 +6,11 @@ The foundations of this client is a clone of https://github.com/mxstbr/react-boi
 
 ## Table of Contents
 
-- [Contributing](Client-Contributing.md) - Contributing flow and code standards.
-- [Development](Client-Development.md) - Getting started instructions.
-- [Features](Client-Features.md) - Brief descriptions of resources used in the stack.
-- [Commands](Client-Commands.md) - The files in the root folder and what they're used for.
-- [Files](Client-Files.md) - The commands you can run in the command line.
+- [Contributing](Client-Contributing) - Contributing flow and code standards.
+- [Development](Client-Development) - Getting started instructions.
+- [Features](Client-Features) - Brief descriptions of resources used in the stack.
+- [Commands](Client-Commands) - The files in the root folder and what they're used for.
+- [Files](Client-Files) - The commands you can run in the command line.
 
 ## License
 
